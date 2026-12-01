@@ -12,9 +12,14 @@ from PIL import Image
 CLASS_NAMES = ["rock", "paper", "scissors"]
 
 IMAGE_SIZE = (150, 150)
-UPLOAD_FOLDER = "uploaded_data"
+PROJECT_FOLDER = os.path.dirname(
+    os.path.dirname(os.path.abspath(__file__))
+)
 
-
+UPLOAD_FOLDER = os.path.join(
+    PROJECT_FOLDER,
+    "uploaded_data"
+)
 def load_uploaded_images():
     images = []
     labels = []

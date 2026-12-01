@@ -1,0 +1,24 @@
+
+services:
+  api:
+    build: .
+    container_name: rps-api
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./uploaded_data:/app/uploaded_data
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    container_name: rps-dashboard
+    command: streamlit run dashboard.py --server.address=0.0.0.0 --server.port=8501
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
