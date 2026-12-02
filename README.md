@@ -37,6 +37,13 @@ uvicorn app.main:app --reload
 streamlit run dashboard.py
 ```
 
+# Deployment Links:
+
+1. Live Dashboard: https://rps-classification-1.onrender.com/
+2. API: https://rps-classification.onrender.com/
+3. API documentation: https://rps-classification.onrender.com/docs
+
+   
 ### Load Testing and Scalability Evaluation
 
 Load testing was performed using Locust to evaluate the performance of the Rock-Paper-Scissors classification API under different Docker deployment configurations.
