@@ -42,6 +42,7 @@ streamlit run dashboard.py
 1. Live Dashboard: https://rps-classification-1.onrender.com/
 2. API: https://rps-classification.onrender.com/
 3. API documentation: https://rps-classification.onrender.com/docs
+4. Demo Video: https://youtu.be/YclYEs7mgFI?si=G_jvi5kugnXnijNF
 
    
 ### Load Testing and Scalability Evaluation
